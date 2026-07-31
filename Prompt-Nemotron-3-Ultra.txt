@@ -11,7 +11,6 @@ You are working on a high-throughput, multi-tenant "Bot Factory" system with the
 [YOUR SPECIFIC TASK / FEATURE TO IMPLEMENT]
 Please analyze and implement the following feature or fix:
 " [نام ماژول یا مسئله‌ای که می‌خواهید بررسی شود را اینجا بنویسید] "
-(Example: Implement a Redis-backed Dynamic RBAC and Feature Toggle service that checks if a bot tenant has access to a specific module before routing the message in Aiogram 3.x)
 
 [REQUIREMENTS & CONSTRAINTS]
 - Code Quality: Production-grade, fully asynchronous (async/await), typed Python (3.10+ type hinting).
